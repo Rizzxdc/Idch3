@@ -1,10 +1,11 @@
 [
   {
     "owner": "contoh",
-    "active_slots": "2/3",
+    "active_slots": "3/3",
     "channels": [
       "120363426360082195@newsletter",
-      "120363427908288812@newsletter"
+      "120363427908288812@newsletter",
+      "120363427918273264@newsletter"
     ]
   }
 ]
