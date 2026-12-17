@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "owner": "contoh",
+    "active_slots": "8/12",
+    "channels": [
+      "120363408893263957@newsletter",
+      "120363431698515134@newsletter",
+      "120363415903941017@newsletter",
+      "120363430500601939@newsletter",
+      "120363432208491872@newsletter",
+      "120363412700219897@newsletter",
+      "120363414822340799@newsletter",
+      "120363414550792391@newsletter"
+    ]
+  }
+]
