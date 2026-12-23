@@ -303,9 +303,18 @@
   },
   {
     "owner": "raden",
-    "active_slots": "1/15",
+    "active_slots": "10/15",
     "channels": [
-      "120363426448897529@newsletter"
+      "120363426448897529@newsletter",
+      "120363400894614613@newsletter",
+      "120363390660011889@newsletter",
+      "120363418219426503@newsletter",
+      "120363418173947905@newsletter",
+      "120363430831553979@newsletter",
+      "120363430603919902@newsletter",
+      "120363414330849978@newsletter",
+      "120363413191564500@newsletter",
+      "120363413744680620@newsletter"
     ]
   }
 ]
