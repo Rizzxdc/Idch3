@@ -418,7 +418,7 @@
   },
   {
     "owner": "fan",
-    "active_slots": "8/15",
+    "active_slots": "13/15",
     "channels": [
       "120363411810206911@newsletter",
       "120363413414312713@newsletter",
@@ -427,7 +427,12 @@
       "120363407007671503@newsletter",
       "120363422304065117@newsletter",
       "120363421152921707@newsletter",
-      "120363429913304795@newsletter"
+      "120363429913304795@newsletter",
+      "120363414268089568@newsletter",
+      "120363415464244753@newsletter",
+      "120363432481339797@newsletter",
+      "120363430199561425@newsletter",
+      "120363431335409562@newsletter"
     ]
   },
   {
