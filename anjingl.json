@@ -523,12 +523,13 @@
   },
   {
     "owner": "kaifu",
-    "active_slots": "4/5",
+    "active_slots": "5/5",
     "channels": [
       "120363407945009253@newsletter",
       "120363404419007501@newsletter",
       "120363424139274669@newsletter",
-      "120363422316816413@newsletter"
+      "120363422316816413@newsletter",
+      "120363417848905834@newsletter"
     ]
   }
 ]
