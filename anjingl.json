@@ -520,5 +520,12 @@
       "120363413368880544@newsletter",
       "120363432240796531@newsletter"
     ]
+  },
+  {
+    "owner": "kaifu",
+    "active_slots": "1/5",
+    "channels": [
+      "120363407945009253@newsletter"
+    ]
   }
 ]
