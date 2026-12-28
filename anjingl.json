@@ -474,5 +474,13 @@
       "120363430747044665@newsletter",
       "120363432240796531@newsletter"
     ]
+  },
+  {
+    "owner": "phe",
+    "active_slots": "2/2",
+    "channels": [
+      "120363426139201155@newsletter",
+      "120363410006552807@newsletter"
+    ]
   }
 ]
