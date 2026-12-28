@@ -300,7 +300,7 @@
   },
   {
     "owner": "muna",
-    "active_slots": "22/24",
+    "active_slots": "22/22",
     "channels": [
       "120363416280721991@newsletter",
       "120363413934603673@newsletter",
@@ -403,13 +403,11 @@
   },
   {
     "owner": "kyouan",
-    "active_slots": "5/5",
+    "active_slots": "3/5",
     "channels": [
       "120363428983975433@newsletter",
       "120363434389543546@newsletter",
-      "120363434976804466@newsletter",
-      "120363416163869954@newsletter",
-      "120363413423061414@newsletter"
+      "120363434976804466@newsletter"
     ]
   },
   {
