@@ -300,7 +300,7 @@
   },
   {
     "owner": "muna",
-    "active_slots": "24/24",
+    "active_slots": "22/24",
     "channels": [
       "120363416280721991@newsletter",
       "120363413934603673@newsletter",
@@ -323,9 +323,7 @@
       "120363415460849732@newsletter",
       "120363434405916946@newsletter",
       "120363416089206400@newsletter",
-      "120363413236302845@newsletter",
-      "120363431186648230@newsletter",
-      "120363432320423969@newsletter"
+      "120363413236302845@newsletter"
     ]
   },
   {
@@ -477,7 +475,7 @@
   },
   {
     "owner": "phe",
-    "active_slots": "2/2",
+    "active_slots": "2/15",
     "channels": [
       "120363426139201155@newsletter",
       "120363410006552807@newsletter"
