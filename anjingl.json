@@ -205,7 +205,7 @@
   },
   {
     "owner": "becky",
-    "active_slots": "10/15",
+    "active_slots": "15/15",
     "channels": [
       "120363413195364342@newsletter",
       "120363413803271328@newsletter",
@@ -216,7 +216,12 @@
       "120363414221674821@newsletter",
       "120363434111090684@newsletter",
       "120363434114281558@newsletter",
-      "120363416472689666@newsletter"
+      "120363416472689666@newsletter",
+      "120363418280051427@newsletter",
+      "120363413565955458@newsletter",
+      "120363432192187504@newsletter",
+      "120363415919265724@newsletter",
+      "120363432428413983@newsletter"
     ]
   }
 ]
