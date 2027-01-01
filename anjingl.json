@@ -463,9 +463,8 @@
   },
   {
     "owner": "zyxon",
-    "active_slots": "2/2",
+    "active_slots": "1/2",
     "channels": [
-      "120363374325226461@newsletter",
       "120363412232771908@newsletter"
     ]
   }
