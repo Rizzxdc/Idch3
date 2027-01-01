@@ -446,5 +446,12 @@
       "120363432314598387@newsletter",
       "120363433148148371@newsletter"
     ]
+  },
+  {
+    "owner": "rio",
+    "active_slots": "1/2",
+    "channels": [
+      "120363425212623956@newsletter"
+    ]
   }
 ]
