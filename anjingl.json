@@ -430,12 +430,13 @@
   },
   {
     "owner": "gagah",
-    "active_slots": "4/15",
+    "active_slots": "5/15",
     "channels": [
       "120363412002346617@newsletter",
       "120363434449225438@newsletter",
       "120363433392989968@newsletter",
-      "120363414749867143@newsletter"
+      "120363414749867143@newsletter",
+      "120363431536014546@newsletter"
     ]
   }
 ]
