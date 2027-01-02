@@ -464,9 +464,10 @@
   },
   {
     "owner": "zib",
-    "active_slots": "1/2",
+    "active_slots": "2/2",
     "channels": [
-      "120363407427382960@newsletter"
+      "120363407427382960@newsletter",
+      "120363413968923080@newsletter"
     ]
   }
 ]
